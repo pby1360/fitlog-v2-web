@@ -33,7 +33,7 @@ jobs:
       - name: Create docs dispatch token
         if: steps.sync.outputs.enabled == 'true'
         id: app
-        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349 # v2
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           app-id: ${{ vars.FITLOG_DOCS_DISPATCH_APP_ID }}
           private-key: ${{ secrets.FITLOG_DOCS_DISPATCH_APP_PRIVATE_KEY }}
